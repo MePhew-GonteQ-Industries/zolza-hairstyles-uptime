@@ -10,14 +10,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 476,
+    "time": 475,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 466,
-    "dailyMinutesDown": {
-      "2025-11-30": 28
-    }
+    "timeYear": 467,
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -35,8 +33,6 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 472,
-    "dailyMinutesDown": {
-      "2025-11-30": 28
-    }
+    "dailyMinutesDown": {}
   }
 ]
